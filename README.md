@@ -6,7 +6,7 @@ A real-time statusline for [Claude Code](https://github.com/anthropics/claude-co
 
 ## Why This Statusline
 
-There are only two things that really matter when vibe-coding: **Context Window** and **Usage** left in your session. Context matters because models have been shown to perform worse as context grows (context rot), and usage matters so you can squeeze every last token out of your session instead of leaving value on the table. This statusline keeps both front and center so you can focus on building.
+Two numbers matter most during a long coding session: **context window** use and the **usage** left in your current session. Context matters because model quality degrades as the context fills up (context rot), and usage matters so you can plan work around your limit instead of hitting it mid-task. This statusline keeps both in view at all times.
 
 ## Requirements
 
@@ -33,8 +33,8 @@ Restart Claude Code or start a new session.
 ### Clone & Install
 
 ```bash
-git clone https://github.com/TahaSabir0/claude-statusline.git
-cd claude-statusline
+git clone https://github.com/TahaSabir0/Best-ClaudeCode-statusline.git
+cd Best-ClaudeCode-statusline
 
 # macOS / Linux
 ./install.sh
@@ -48,7 +48,7 @@ cd claude-statusline
 1. **Download the script:**
 
    ```bash
-   curl -o ~/.claude/hooks/statusline.js https://raw.githubusercontent.com/TahaSabir0/claude-statusline/main/statusline.js
+   curl -o ~/.claude/hooks/statusline.js https://raw.githubusercontent.com/TahaSabir0/Best-ClaudeCode-statusline/main/statusline.js
    ```
 
 2. **Make it executable:**
